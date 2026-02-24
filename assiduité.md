@@ -1,3 +1,5 @@
+# Exercice Assiduité ALGO
+
 **Nom :** Hugo LEMAIRE  
 **Classe :** 1A2
 
@@ -115,5 +117,6 @@ fin fonction
 ```
 
 ---
+
 
 **Hugo LEMAIRE - 1A2**
