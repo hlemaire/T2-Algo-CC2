@@ -133,3 +133,5 @@ Fonction TrouverMeilleur(mot_ref, dico)
 Fin Fonction
 ```
 ---
+
+**Hugo LEMAIRE - 1A2**
