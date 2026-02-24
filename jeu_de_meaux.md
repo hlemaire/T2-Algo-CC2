@@ -29,6 +29,9 @@ Fonction Levenshtein(a, b) : Entier
         Retourner 1 + Min(suppression, insertion, subst)
     Fin Si
 Fin Fonction
+```
+
+---
 
 ## 2. Analyse par rapport au dictionnaire
 *Cette fonction cherche la distance la plus petite et on compte combien de mots l'ont.*
@@ -56,6 +59,8 @@ Fonction AnalyserDictionnaire(mot, dictionnaire)
 Fin Fonction
 ```
 
+---
+
 ## 3. Calcul du score d'humour
 *La formule mathématique pour noter le mot.*
 
@@ -80,6 +85,8 @@ Fonction CalculerHumour(prop, ref, dico) : Réel
 Fin Fonction
 ```
 
+---
+
 ## 4. Construction des variantes (Recursif)
 *La fonction utilise une liste globale pour pas m'embêter à la renvoyer à chaque fois.*
 
@@ -98,6 +105,8 @@ Procedure GenererVariantes(mot, nb_modifs)
     Fin Pour
 Fin Procedure
 ```
+
+---
 
 ## 5. Trouver le mot le plus drôle pour "Trancho"
 
@@ -123,3 +132,4 @@ Fonction TrouverMeilleur(mot_ref, dico)
     Retourner TopMot
 Fin Fonction
 ```
+---
